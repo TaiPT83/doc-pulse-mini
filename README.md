@@ -32,13 +32,14 @@ python src/scraper.py                              # Scrape 50 articles to data/
 python src/uploader.py                             # Initial API upload (~50 files, ~91 chunks)
 python src/ask.py "How do I add a YouTube video?"  # Query the assistant
 python main.py                                     # Run delta sync
+python -m unittest discover -s tests -v            # Run unit tests
 ```
 
 ## Chunking Strategy & Tradeoffs
 
 - **Chunking:** Uses Gemini `white_space_config` with `max_tokens_per_chunk=500` and `max_overlap_tokens=50`. This keeps step-by-step guides intact while keeping the `Article URL:` header retrievable. Estimated chunks are logged using `round(words * 1.3)` with a stride of 450 tokens.
 - **UI & state notes:** Google AI Studio's Playground Tools menu did not expose an option to attach an API-created File Search Store, so `src/ask.py` validates answers directly against `fileSearchStores/optibotkb-sqqdc9slyrxx` via the API. State files (`.state/manifest.json`, `.state/store.json`) are committed back by CI so stateless runs skip unchanged articles.
-- **Deferred (8-hour scope):** Updated articles upload a new revision without deleting the prior version from the store; automated unit tests are omitted.
+- **Deferred (8-hour scope):** Updated articles upload a new revision without deleting the prior version from the store.
 
 ## Docker (Single Run, Exit 0)
 
