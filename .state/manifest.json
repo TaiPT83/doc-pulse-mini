@@ -122,8 +122,8 @@
   "360016990233": {
     "slug": "360016990233-multi-users-invite-your-team-members-to-your-account",
     "url": "https://support.optisigns.com/hc/en-us/articles/360016990233-Multi-users-Invite-your-team-members-to-your-account",
-    "updated_at": "2026-12-17T20:43:49Z",
-    "content_hash": "32025db3ecf6ed33b763cce015b6654450b864b8fdcded2cbd99f6a487d868e7"
+    "updated_at": "2026-12-28T17:03:02Z",
+    "content_hash": "8c3f2399308fffef34e2885d096c7136e4e51a13da5a09d0934a0524fe6e71ad"
   },
   "360038769394": {
     "slug": "360038769394-how-to-create-and-use-the-yelp-app",
@@ -152,8 +152,8 @@
   "360046356113": {
     "slug": "360046356113-advanced-security-managing-user-roles",
     "url": "https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles",
-    "updated_at": "2026-12-18T17:07:20Z",
-    "content_hash": "e8b961d6f38a2bc441d5c0fabb1304423ec419695770c601a6e0d5d22e416d4b"
+    "updated_at": "2026-12-28T17:02:25Z",
+    "content_hash": "eff9c554363d9208dc24a5fad7dab50f6f49b93f89491ae2a56e9859647aedcf"
   },
   "360046859534": {
     "slug": "360046859534-how-to-use-the-twitch-app",
@@ -212,8 +212,8 @@
   "360061576673": {
     "slug": "360061576673-advanced-enforce-sso-login-for-your-account",
     "url": "https://support.optisigns.com/hc/en-us/articles/360061576673-Advanced-Enforce-SSO-login-for-your-account",
-    "updated_at": "2026-12-17T20:43:50Z",
-    "content_hash": "8ff4b15d265ead885621af2421cca9ecbad9c5a5a8c402b896e6c3bb39e1b148"
+    "updated_at": "2026-12-28T17:02:24Z",
+    "content_hash": "f04fc6fa9155e8c319cd60cbdcf68fbafcffa3f03526c08ede2655e66d65f6eb"
   },
   "360063693093": {
     "slug": "360063693093-how-to-use-approval-workflow-feature",
@@ -304,5 +304,161 @@
     "url": "https://support.optisigns.com/hc/en-us/articles/360047275934-Whitelist-OptiSigns-IP-Addresses-Ports",
     "updated_at": "2026-12-23T17:50:27Z",
     "content_hash": "53c77cf24fca218a3a5cd6a22111bf60b82fcbbcd02765d981fcfba1717e4417"
+  },
+  "40736654972563": {
+    "slug": "40736654972563-optisigns-pro-promax-player-troubleshooting-guide",
+    "url": "https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide",
+    "updated_at": "2026-12-28T22:09:49Z",
+    "content_hash": "30b3cda5a3f485139d01649a81466f858b5050835aa0b42b8d13f18b931b9275"
+  },
+  "38062664690195": {
+    "slug": "38062664690195-tagging-in-optisigns",
+    "url": "https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns",
+    "updated_at": "2026-12-28T22:09:04Z",
+    "content_hash": "b1542c75f7d2cebf2ac981031a876288dfe114da90e2f4487d37be700c02d2b5"
+  },
+  "360055486554": {
+    "slug": "360055486554-remotely-control-and-command-optisigns-devices",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices",
+    "updated_at": "2026-12-28T22:09:04Z",
+    "content_hash": "c565e9def69cd81704dd96f9724cc44931287383389854d10bf751e728c1cd96"
+  },
+  "35577511423635": {
+    "slug": "35577511423635-optisigns-pro-player-advanced-features",
+    "url": "https://support.optisigns.com/hc/en-us/articles/35577511423635-OptiSigns-Pro-Player-Advanced-Features",
+    "updated_at": "2026-12-28T22:09:03Z",
+    "content_hash": "7b6183d3979f4935f0792ece085370420b0264636b51c2698e1defa37131d6a1"
+  },
+  "360056090593": {
+    "slug": "360056090593-optisigns-side-menu-options",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360056090593-OptiSigns-Side-Menu-Options",
+    "updated_at": "2026-12-28T22:09:03Z",
+    "content_hash": "f4ee39925f0e62de27f6d322eac963cbcb88f3d3ee99de73e21c6a120f1436a9"
+  },
+  "53497007807251": {
+    "slug": "53497007807251-device-management-and-mass-provisioning",
+    "url": "https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning",
+    "updated_at": "2026-12-28T22:04:49Z",
+    "content_hash": "d6743d8ebd966095a0c4da90d6f2cc47c83c877f9d5bdd47da2f45a7719c785e"
+  },
+  "59043702015891": {
+    "slug": "59043702015891-get-a-new-pairing-code-for-your-screen",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen",
+    "updated_at": "2026-12-28T20:24:28Z",
+    "content_hash": "2c590d7f1c1377c3f622dc2671ae926e78f2961997b3ae352e8ab4899a9c5197"
+  },
+  "59043718910611": {
+    "slug": "59043718910611-mute-a-screen-or-change-its-volume",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume",
+    "updated_at": "2026-12-28T20:16:12Z",
+    "content_hash": "68326509c0ffa2a42036af6fed45509838ba1d444c205bcf436835bfd54be158"
+  },
+  "59043693139603": {
+    "slug": "59043693139603-optisigns-plans-and-pricing",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing",
+    "updated_at": "2026-12-28T20:08:12Z",
+    "content_hash": "d6ee643bc44592d053d791acdbfe962585f413160a31cb88f1d65afa6e9bd4f6"
+  },
+  "4414563863827": {
+    "slug": "4414563863827-get-started-with-optisigns-api",
+    "url": "https://support.optisigns.com/hc/en-us/articles/4414563863827-Get-Started-with-OptiSigns-API",
+    "updated_at": "2026-12-28T19:53:43Z",
+    "content_hash": "77cdb649e25510f4a87015fc761b1a2e971543ee27e6177cdf02ecfed5106a05"
+  },
+  "4414563797139": {
+    "slug": "4414563797139-generate-manage-an-optisigns-api-key",
+    "url": "https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-an-OptiSigns-API-Key",
+    "updated_at": "2026-12-28T19:53:42Z",
+    "content_hash": "0433f69b711498b28c90032acd11eafbdadf361d6b1d552860bf5c8f03f005b9"
+  },
+  "360024859713": {
+    "slug": "360024859713-how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360024859713-How-to-Display-Microsoft-Power-BI-Dashboards-Reports-with-OptiSigns",
+    "updated_at": "2026-12-28T18:19:51Z",
+    "content_hash": "3665f72dbf22ef768d18b49763e841fe90bc42d64f6cc5a01f3f2c7da264545d"
+  },
+  "55447693635731": {
+    "slug": "55447693635731-how-to-display-grafana-dashboards-on-optisigns",
+    "url": "https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns",
+    "updated_at": "2026-12-28T18:19:10Z",
+    "content_hash": "5dfbba6cf33214723127b22419361d6422922c674a1212d157a8dee754f8a451"
+  },
+  "56493703696659": {
+    "slug": "56493703696659-how-to-display-datadog-dashboards-on-optisigns",
+    "url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns",
+    "updated_at": "2026-12-28T18:18:48Z",
+    "content_hash": "ba312e2d9c0ff0bc2641edecc26f84fcd4184779297a5e5562be6dd497ecf4e2"
+  },
+  "360048914673": {
+    "slug": "360048914673-edit-screen-what-does-each-option-do",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-Does-Each-Option-Do",
+    "updated_at": "2026-12-28T17:46:51Z",
+    "content_hash": "425dd93fd102430ab714bcf4ff3ac49cd1b8d066bae41bdd90d05b30fd324b6d"
+  },
+  "360016981853": {
+    "slug": "360016981853-creating-and-using-schedules-with-optisigns",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360016981853-Creating-and-Using-Schedules-with-OptiSigns",
+    "updated_at": "2026-12-28T17:46:48Z",
+    "content_hash": "d7078ebb1e91ff54089dc5e5f686fc811e501c7addc2ed99bbbc818f0b5b2e74"
+  },
+  "360016374813": {
+    "slug": "360016374813-set-up-add-or-unpair-a-screen",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360016374813-Set-Up-Add-or-Unpair-a-Screen",
+    "updated_at": "2026-12-28T17:46:46Z",
+    "content_hash": "4bea0a1e2f6ef1d470d8425d4981cf04d8719cae891fada24665b9e84b00ef7c"
+  },
+  "33940834613139": {
+    "slug": "33940834613139-what-do-i-get-with-an-optisigns-free-plan",
+    "url": "https://support.optisigns.com/hc/en-us/articles/33940834613139-What-Do-I-Get-With-an-OptiSigns-Free-Plan",
+    "updated_at": "2026-12-28T17:46:44Z",
+    "content_hash": "24c4c7a9df447b6ed8fb6a46e19818cbe5721bb2c5efe856d1eeec6e2537c987"
+  },
+  "1500000493782": {
+    "slug": "1500000493782-billing-changing-plans-or-screen-counts",
+    "url": "https://support.optisigns.com/hc/en-us/articles/1500000493782-Billing-Changing-Plans-or-Screen-Counts",
+    "updated_at": "2026-12-28T17:46:41Z",
+    "content_hash": "49e65257f3b85652b2d2045fbe2b72dd53894b424fcc8442c750badbcc70be6a"
+  },
+  "360037391854": {
+    "slug": "360037391854-how-to-display-content-from-websites-that-require-a-login",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360037391854-How-to-Display-Content-From-Websites-That-Require-a-Login",
+    "updated_at": "2026-12-28T17:46:24Z",
+    "content_hash": "59ffdfe22d8ff57dcd9528600cc5b24c341d33c60ae24b7d368f5005a76d7a19"
+  },
+  "35626165056787": {
+    "slug": "35626165056787-how-to-contact-optisigns-support",
+    "url": "https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support",
+    "updated_at": "2026-12-28T17:11:07Z",
+    "content_hash": "ae5196bb7689428f4267a525877a568b06134cf23e91b5431c5246e373234397"
+  },
+  "59039625496211": {
+    "slug": "59039625496211-forgot-your-password-or-didn-t-get-the-reset-email",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email",
+    "updated_at": "2026-12-28T17:10:52Z",
+    "content_hash": "1ca53f66d21da13700881d3e15036d6e5ce71c02c373609ea98345aeeed5f98d"
+  },
+  "4404616314515": {
+    "slug": "4404616314515-how-to-change-account-owners",
+    "url": "https://support.optisigns.com/hc/en-us/articles/4404616314515-How-to-Change-Account-Owners",
+    "updated_at": "2026-12-28T17:10:52Z",
+    "content_hash": "3cc681aa3266d44fbc50120ba0b0050fa2e490d150c02e28d854eec2a3030f17"
+  },
+  "27458261258387": {
+    "slug": "27458261258387-move-screens-or-devices-from-one-account-to-another",
+    "url": "https://support.optisigns.com/hc/en-us/articles/27458261258387-Move-Screens-or-Devices-from-One-Account-to-Another",
+    "updated_at": "2026-12-28T17:09:47Z",
+    "content_hash": "ac4a63690b74d88db75d6cde43aa403f11d89e6aaee0784276d6d212b0af9add"
+  },
+  "18823504383891": {
+    "slug": "18823504383891-optisigns-getting-started-guide",
+    "url": "https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide",
+    "updated_at": "2026-12-28T17:02:22Z",
+    "content_hash": "9e4d9605dabd6a2e8e6e4bbfbe175be5b8f14e86b4960f18c991d6abce328469"
+  },
+  "360034883113": {
+    "slug": "360034883113-working-with-teams-and-security-levels",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels",
+    "updated_at": "2026-12-28T16:27:26Z",
+    "content_hash": "ff316538be9a3b6bd7b21bf7b61459db35f435ce3550fa6e4754cd2f47520ebe"
   }
 }
