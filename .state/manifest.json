@@ -460,5 +460,29 @@
     "url": "https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels",
     "updated_at": "2026-12-28T16:27:26Z",
     "content_hash": "ff316538be9a3b6bd7b21bf7b61459db35f435ce3550fa6e4754cd2f47520ebe"
+  },
+  "59128338772755": {
+    "slug": "59128338772755-content-approval-with-revue",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59128338772755-Content-Approval-with-Revue",
+    "updated_at": "2026-12-30T21:41:27Z",
+    "content_hash": "3119591bd6ac3c01f6da983c883f46f9b1f04cf22f66346da13541443fa51dd7"
+  },
+  "20062273670163": {
+    "slug": "20062273670163-how-to-control-and-schedule-playlist-items",
+    "url": "https://support.optisigns.com/hc/en-us/articles/20062273670163-How-to-Control-and-Schedule-Playlist-Items",
+    "updated_at": "2026-12-30T21:39:55Z",
+    "content_hash": "90a448b75581027a66a59ef1fe8d7b15a3f2b3b9d2b32ef8794d91ef16d4fd81"
+  },
+  "18988049363859": {
+    "slug": "18988049363859-push-contents-to-your-screens",
+    "url": "https://support.optisigns.com/hc/en-us/articles/18988049363859-Push-Contents-to-your-Screens",
+    "updated_at": "2026-12-30T21:36:42Z",
+    "content_hash": "0df69a7320845ecb3d5961eded226a82cb32e7b06da9398754f46706fcd7cdec"
+  },
+  "360016247974": {
+    "slug": "360016247974-how-to-upload-manage-your-files-assets",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360016247974-How-to-Upload-Manage-Your-Files-Assets",
+    "updated_at": "2026-12-30T21:21:37Z",
+    "content_hash": "13decf1191a0e10eafa4aa495ee14076344a2f2c5a768bc0cec4e52350b7335c"
   }
 }
